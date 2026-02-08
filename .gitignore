@@ -1,0 +1,18 @@
+# 1. Directorio de trabajo local (pesado y específico de tu máquina)
+.terraform/
+
+# 2. Archivos de estado (¡MUY IMPORTANTE!)
+# Contienen información sensible de tu infraestructura en texto plano
+*.tfstate
+*.tfstate.backup
+
+# 3. Variables con valores reales
+# Aquí es donde solemos meter las claves por error
+*.tfvars
+*.tfvars.json
+
+# 4. Archivos de logs de errores
+crash.log
+
+# 5. Variables de entorno locales
+.env
